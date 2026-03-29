@@ -1,6 +1,7 @@
 # FastMind: A Lighter Alternative to LangGraph for Python Agent Development 
 
- [中文版文档](http://..)
+ [中文版文档](https://github.com/kandada/fastmind/wiki/FastMind%EF%BC%9A%E6%AF%94-LangGraph-%E6%9B%B4%E8%BD%BB%E9%87%8F%E7%9A%84-Python-Agent-%E6%A1%86%E6%9E%B6)
+
 In the AI Agent development landscape, LangGraph is a well-known framework. But if you're looking for a lighter, simpler, and faster development alternative, **FastMind** deserves your attention.
 
 ## Project Positioning
