@@ -1,6 +1,7 @@
 # FastMind：比 LangGraph 更轻量的 Python Agent 框架
 
 [English](http://github.com/kandada/fastmind/wiki)
+
 在 AI Agent 开发领域，LangGraph 是一个知名的框架，但如果你正在寻找一个更轻量、更简洁、更适合快速开发的替代方案，那么 **FastMind** 值得你关注。
 
 ## 项目定位
